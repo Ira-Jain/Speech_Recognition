@@ -1,0 +1,1 @@
+A speech recognition project which is trained to recognize 4 words - 'on', 'off', 'temperature' and 'humidity'. Each of these performs an action in the simple breadboard circuit; 'on' and 'off' turn the LED on and off respectively. 'temperature' and 'humidity' display respective readings from a DHT 11 sensor on an OLED screen.
